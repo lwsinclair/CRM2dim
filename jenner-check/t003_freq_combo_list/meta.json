@@ -1,0 +1,8 @@
+{
+  "bundle": "t003_freq_combo_list",
+  "source_file": "application_CRM2dim.sas",
+  "source_blob_sha": "a2e78034f127bc859435acac8c3bcf89e69a2fe4",
+  "source_commit": "404f235612bc803651df2e9bcc0bcdca6eb498e6",
+  "tier": "real_data",
+  "notes": "PROC FREQ TABLES si*tj / LIST over the 20-patient current_data, listing patients per dose combination. Data + freq from application_CRM2dim.sas."
+}

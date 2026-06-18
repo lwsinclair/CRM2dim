@@ -1,0 +1,8 @@
+{
+  "bundle": "t004_freq_tox_by_level",
+  "source_file": "application_CRM2dim.sas",
+  "source_blob_sha": "a2e78034f127bc859435acac8c3bcf89e69a2fe4",
+  "source_commit": "404f235612bc803651df2e9bcc0bcdca6eb498e6",
+  "tier": "real_data",
+  "notes": "PROC FREQ TABLES tj*y over the 20-patient current_data, cross-tabulating toxicity by second-agent dose level. Data from application_CRM2dim.sas."
+}

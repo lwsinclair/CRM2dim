@@ -1,0 +1,8 @@
+{
+  "bundle": "t002_current_data",
+  "source_file": "application_CRM2dim.sas",
+  "source_blob_sha": "a2e78034f127bc859435acac8c3bcf89e69a2fe4",
+  "source_commit": "404f235612bc803651df2e9bcc0bcdca6eb498e6",
+  "tier": "real_data",
+  "notes": "DATA step reading the 20-patient accumulated trial dataset via INPUT/CARDS + PROC PRINT NOOBS. Verbatim current_data from application_CRM2dim.sas."
+}
